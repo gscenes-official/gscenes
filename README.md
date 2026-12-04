@@ -19,16 +19,16 @@ AI 原生男男向短剧，你想看的男男故事，都在基色。
 
 基色官网入口：
 
-[https://chgdj.com/I3TLQ6S](https://chgdj.com/I3TLQ6S)
+[https://v3k9m.cc/I3TLQ6S](https://v3k9m.cc/I3TLQ6S)
 
 # 安卓 App 下载
 
 基色安卓官方包下载：
 
-[https://chgdj.com/tPdSWGK](https://chgdj.com/tPdSWGK)
+[https://v3k9m.cc/tPdSWGK](https://v3k9m.cc/tPdSWGK)
 
 # iPhone 和 iPad
 
 通过浏览器打开网页版：
 
-[https://chgdj.com/I3TLQ6S](https://chgdj.com/I3TLQ6S)
+[https://v3k9m.cc/I3TLQ6S](https://v3k9m.cc/I3TLQ6S)
